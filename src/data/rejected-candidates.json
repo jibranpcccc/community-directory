@@ -765,24 +765,24 @@
     "platform": "telegram",
     "reason": "dead-link",
     "date": "2026-08-21T04:42:49.346Z",
-    "lastSeenAt": "2026-11-16T14:11:07.242Z",
-    "timesSeen": 49
+    "lastSeenAt": "2026-11-28T14:42:28.674Z",
+    "timesSeen": 50
   },
   {
     "url": "https://t.me/design_work",
     "platform": "telegram",
-    "reason": "dead-link",
+    "reason": "Pre-filtered: No strong job-intent keywords found (e.g. jobs, hiring, careers, internships, vacancies).",
     "date": "2026-08-21T04:42:49.346Z",
-    "lastSeenAt": "2026-10-21T20:59:19.772Z",
-    "timesSeen": 9
+    "lastSeenAt": "2026-11-28T14:42:28.674Z",
+    "timesSeen": 10
   },
   {
     "url": "https://t.me/itfreelance",
     "platform": "telegram",
     "reason": "Pre-filtered: No strong job-intent keywords found (e.g. jobs, hiring, careers, internships, vacancies).",
     "date": "2026-08-21T04:42:49.346Z",
-    "lastSeenAt": "2026-11-16T14:11:07.242Z",
-    "timesSeen": 30
+    "lastSeenAt": "2026-11-28T14:42:28.674Z",
+    "timesSeen": 31
   },
   {
     "url": "https://t.me/writing_jobs",
@@ -1639,8 +1639,8 @@
     "platform": "discord",
     "reason": "dead-link",
     "date": "2026-08-23T12:19:51.715Z",
-    "lastSeenAt": "2026-11-17T15:07:26.646Z",
-    "timesSeen": 49
+    "lastSeenAt": "2026-11-28T14:42:28.674Z",
+    "timesSeen": 50
   },
   {
     "url": "https://discord.gg/awHZtSf89q",
@@ -1908,8 +1908,8 @@
     "platform": "telegram",
     "reason": "unconfirmed-target-market",
     "date": "2026-08-24T12:25:35.427Z",
-    "lastSeenAt": "2026-11-12T14:08:38.953Z",
-    "timesSeen": 6,
+    "lastSeenAt": "2026-11-28T14:42:28.674Z",
+    "timesSeen": 7,
     "title": "The Job Alert"
   },
   {
@@ -2103,8 +2103,8 @@
     "platform": "discord",
     "reason": "unconfirmed-target-market",
     "date": "2026-08-25T12:26:20.198Z",
-    "lastSeenAt": "2026-11-05T13:40:21.144Z",
-    "timesSeen": 5,
+    "lastSeenAt": "2026-11-28T14:42:28.674Z",
+    "timesSeen": 6,
     "title": "Break Into Tech Sales"
   },
   {
@@ -4356,8 +4356,8 @@
     "platform": "telegram",
     "reason": "Platform title/description not job related: No verified employment, job alert, or hiring keywords found.",
     "date": "2026-09-02T15:31:08.648Z",
-    "lastSeenAt": "2026-09-17T10:36:20.146Z",
-    "timesSeen": 2,
+    "lastSeenAt": "2026-11-28T14:42:28.674Z",
+    "timesSeen": 3,
     "title": "Hworknet Community"
   },
   {
@@ -4365,8 +4365,8 @@
     "platform": "telegram",
     "reason": "Platform title/description not job related: No verified employment, job alert, or hiring keywords found.",
     "date": "2026-09-02T15:31:08.648Z",
-    "lastSeenAt": "2026-09-02T15:31:08.648Z",
-    "timesSeen": 1,
+    "lastSeenAt": "2026-11-28T14:42:28.674Z",
+    "timesSeen": 2,
     "title": "Крезюме Вакансії"
   },
   {
@@ -4374,8 +4374,8 @@
     "platform": "telegram",
     "reason": "Pre-filtered: No strong job-intent keywords found (e.g. jobs, hiring, careers, internships, vacancies).",
     "date": "2026-09-02T15:31:08.648Z",
-    "lastSeenAt": "2026-09-02T15:31:08.648Z",
-    "timesSeen": 1
+    "lastSeenAt": "2026-11-28T14:42:28.674Z",
+    "timesSeen": 2
   },
   {
     "url": "https://chat.whatsapp.com/CS3Nv75h6UY4lItMMeMZAC",
@@ -5784,8 +5784,8 @@
     "platform": "telegram",
     "reason": "Platform title/description not job related: No verified employment, job alert, or hiring keywords found.",
     "date": "2026-09-08T10:13:10.042Z",
-    "lastSeenAt": "2026-11-19T14:50:10.690Z",
-    "timesSeen": 6,
+    "lastSeenAt": "2026-11-28T14:42:28.674Z",
+    "timesSeen": 7,
     "title": "Owafk Africa"
   },
   {
@@ -13042,8 +13042,8 @@
     "platform": "telegram",
     "reason": "Platform title/description not job related: No verified employment, job alert, or hiring keywords found.",
     "date": "2026-10-26T22:01:06.961Z",
-    "lastSeenAt": "2026-10-26T22:01:06.961Z",
-    "timesSeen": 1,
+    "lastSeenAt": "2026-11-28T14:42:28.674Z",
+    "timesSeen": 2,
     "title": "Работа в Дубае (вакансии&#33;)"
   },
   {
@@ -13051,8 +13051,8 @@
     "platform": "telegram",
     "reason": "unknown-status",
     "date": "2026-10-26T22:01:06.961Z",
-    "lastSeenAt": "2026-10-26T22:01:06.961Z",
-    "timesSeen": 1
+    "lastSeenAt": "2026-11-28T14:42:28.674Z",
+    "timesSeen": 2
   },
   {
     "url": "https://discord.gg/JYpHjaCN",
@@ -16277,6 +16277,73 @@
     "reason": "insufficient-publication-confidence",
     "date": "2026-11-28T00:46:35.763Z",
     "lastSeenAt": "2026-11-28T00:46:35.763Z",
+    "timesSeen": 1
+  },
+  {
+    "url": "https://t.me/dubaiprofi",
+    "platform": "telegram",
+    "reason": "Platform title/description not job related: No verified employment, job alert, or hiring keywords found.",
+    "date": "2026-11-28T14:42:28.674Z",
+    "lastSeenAt": "2026-11-28T14:42:28.674Z",
+    "timesSeen": 1,
+    "title": "Поиск специалистов в Дубае"
+  },
+  {
+    "url": "https://discord.gg/eUsWxVC",
+    "platform": "discord",
+    "reason": "dead-link",
+    "date": "2026-11-28T14:42:28.674Z",
+    "lastSeenAt": "2026-11-28T14:42:28.674Z",
+    "timesSeen": 1
+  },
+  {
+    "url": "https://discord.gg/infohire",
+    "platform": "discord",
+    "reason": "Platform title/description not job related: No verified employment, job alert, or hiring keywords found.",
+    "date": "2026-11-28T14:42:28.674Z",
+    "lastSeenAt": "2026-11-28T14:42:28.674Z",
+    "timesSeen": 1,
+    "title": "InfoHire"
+  },
+  {
+    "url": "https://discord.gg/the-sell-club",
+    "platform": "discord",
+    "reason": "Pre-filtered: No strong job-intent keywords found (e.g. jobs, hiring, careers, internships, vacancies).",
+    "date": "2026-11-28T14:42:28.674Z",
+    "lastSeenAt": "2026-11-28T14:42:28.674Z",
+    "timesSeen": 1
+  },
+  {
+    "url": "https://chat.whatsapp.com/alloverindiasalesjobs",
+    "platform": "whatsapp",
+    "reason": "Platform title/description not job related: No verified employment, job alert, or hiring keywords found.",
+    "date": "2026-11-28T14:42:28.674Z",
+    "lastSeenAt": "2026-11-28T14:42:28.674Z",
+    "timesSeen": 1,
+    "title": "Alloverindiasalesjobs"
+  },
+  {
+    "url": "https://t.me/jobs_in_india_and_africa",
+    "platform": "telegram",
+    "reason": "dead-link",
+    "date": "2026-11-28T14:42:28.674Z",
+    "lastSeenAt": "2026-11-28T14:42:28.674Z",
+    "timesSeen": 1
+  },
+  {
+    "url": "https://t.me/jobsindubai",
+    "platform": "telegram",
+    "reason": "dead-link",
+    "date": "2026-11-28T14:42:28.674Z",
+    "lastSeenAt": "2026-11-28T14:42:28.674Z",
+    "timesSeen": 1
+  },
+  {
+    "url": "https://t.me/revacancy_global",
+    "platform": "telegram",
+    "reason": "Pre-filtered: No strong job-intent keywords found (e.g. jobs, hiring, careers, internships, vacancies).",
+    "date": "2026-11-28T14:42:28.674Z",
+    "lastSeenAt": "2026-11-28T14:42:28.674Z",
     "timesSeen": 1
   }
 ]
