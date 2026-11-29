@@ -1,73 +1,5 @@
 [
   {
-    "id": "medical-locum-jobs-scholarships-ngo-overseas-jobs-telegram",
-    "slug": "medical-locum-jobs-scholarships-ngo-overseas-jobs-telegram",
-    "title": "Medical Locum Jobs -Scholarships/ NGO/ Overseas Jobs",
-    "platform": "telegram",
-    "vertical": "jobs",
-    "category": "healthcare-jobs",
-    "subcategory": "Nursing & Medical",
-    "tags": [
-      "telegram",
-      "jobs",
-      "healthcarejobs"
-    ],
-    "inviteUrl": "https://t.me/locumchannel",
-    "description": "This is the Telegram channel of Medical Locum Jobs Recruiting agency for Job advert placement across AfricaManagement: +2349059951180 ( WhatsApp)Terms & Condition:https://medlocumjobs.com/terms-of-service",
-    "descriptionSource": "platform",
-    "language": null,
-    "country": "GLOBAL",
-    "countryCode": "GLOBAL",
-    "city": null,
-    "countryEvidence": null,
-    "jobTypes": [
-      "healthcare-jobs"
-    ],
-    "industries": [],
-    "workArrangement": "unknown",
-    "experienceLevels": [],
-    "visaSponsorship": "unknown",
-    "accessType": "unknown",
-    "communityType": "unknown",
-    "memberCount": 11690,
-    "memberCountSource": "https://t.me/locumchannel",
-    "memberCountCheckedAt": "2026-11-22T13:43:17.403Z",
-    "verificationStatus": "unverified",
-    "linkStatus": "active",
-    "lastKnownLinkStatus": "active",
-    "lastSuccessfulValidationAt": "2026-11-22T13:43:17.403Z",
-    "sourceUrls": [
-      "https://t.me/locumchannel"
-    ],
-    "sourceCheckedAt": null,
-    "sourceVerification": null,
-    "discoveryMethod": "gemini-search",
-    "discoveredAt": "2026-11-22T13:43:17.403Z",
-    "lastCheckedAt": "2026-11-22T13:43:17.403Z",
-    "updatedAt": "2026-11-22T13:43:17.403Z",
-    "safetyFlags": [],
-    "guildId": null,
-    "published": false,
-    "featured": false,
-    "firstSeenAt": "2026-11-22T13:43:17.403Z",
-    "lastSeenAt": "2026-11-22T13:43:17.403Z",
-    "timesSeen": 1,
-    "providerIds": [
-      "gemini-search"
-    ],
-    "observedRunIds": [
-      "run_1795354997403_eif7n",
-      "run_1795354997928_19xph"
-    ],
-    "querySource": "site:t.me hospital nursing jobs Global group",
-    "sourceHostname": "t.me",
-    "publicationTier": "C",
-    "autoPublishBlockedReasons": [
-      "validation-stale-158h",
-      "unconfirmed-country-evidence: No factual geographic evidence matching GLOBAL found in platform title, description, or verified source text. (Pronouns like \"us\", tags, or bare sourceUrls alone are insufficient)"
-    ]
-  },
-  {
     "id": "medical-representative-job-telegram",
     "slug": "medical-representative-job-telegram",
     "title": "Medical representative job",
@@ -131,7 +63,7 @@
     "sourceHostname": "t.me",
     "publicationTier": "C",
     "autoPublishBlockedReasons": [
-      "validation-stale-131h",
+      "validation-stale-142h",
       "unconfirmed-country-evidence: No factual geographic evidence matching IN found in platform title, description, or verified source text. (Pronouns like \"us\", tags, or bare sourceUrls alone are insufficient)"
     ]
   },
@@ -199,7 +131,7 @@
     "sourceHostname": "t.me",
     "publicationTier": "C",
     "autoPublishBlockedReasons": [
-      "validation-stale-107h",
+      "validation-stale-118h",
       "unconfirmed-country-evidence: No factual geographic evidence matching GLOBAL found in platform title, description, or verified source text. (Pronouns like \"us\", tags, or bare sourceUrls alone are insufficient)"
     ]
   },
@@ -267,7 +199,7 @@
     "sourceHostname": "t.me",
     "publicationTier": "C",
     "autoPublishBlockedReasons": [
-      "validation-stale-84h",
+      "validation-stale-94h",
       "unconfirmed-country-evidence: No factual geographic evidence matching GLOBAL found in platform title, description, or verified source text. (Pronouns like \"us\", tags, or bare sourceUrls alone are insufficient)"
     ]
   },
@@ -344,7 +276,7 @@
     "sourceHostname": "t.me",
     "publicationTier": "C",
     "autoPublishBlockedReasons": [
-      "validation-stale-84h",
+      "validation-stale-94h",
       "duplicate-published: Matching community title on telegram: \"Remote Jobs👨‍💻\" vs \"Remote Jobs\""
     ]
   },
@@ -412,7 +344,7 @@
     "sourceHostname": "t.me",
     "publicationTier": "C",
     "autoPublishBlockedReasons": [
-      "validation-stale-84h",
+      "validation-stale-94h",
       "unconfirmed-country-evidence: No factual geographic evidence matching GLOBAL found in platform title, description, or verified source text. (Pronouns like \"us\", tags, or bare sourceUrls alone are insufficient)"
     ]
   },
@@ -480,7 +412,7 @@
     "sourceHostname": "t.me",
     "publicationTier": "C",
     "autoPublishBlockedReasons": [
-      "validation-stale-84h",
+      "validation-stale-94h",
       "unconfirmed-country-evidence: No factual geographic evidence matching GLOBAL found in platform title, description, or verified source text. (Pronouns like \"us\", tags, or bare sourceUrls alone are insufficient)"
     ]
   },
@@ -548,7 +480,7 @@
     "sourceHostname": "discord.gg",
     "publicationTier": "C",
     "autoPublishBlockedReasons": [
-      "validation-stale-84h",
+      "validation-stale-94h",
       "unconfirmed-country-evidence: No factual geographic evidence matching GLOBAL found in platform title, description, or verified source text. (Pronouns like \"us\", tags, or bare sourceUrls alone are insufficient)"
     ]
   },
@@ -620,7 +552,7 @@
     "sourceHostname": "t.me",
     "publicationTier": "C",
     "autoPublishBlockedReasons": [
-      "validation-stale-60h"
+      "validation-stale-71h"
     ]
   },
   {
@@ -687,7 +619,7 @@
     "sourceHostname": "t.me",
     "publicationTier": "C",
     "autoPublishBlockedReasons": [
-      "validation-stale-60h",
+      "validation-stale-71h",
       "unconfirmed-country-evidence: No factual geographic evidence matching GLOBAL found in platform title, description, or verified source text. (Pronouns like \"us\", tags, or bare sourceUrls alone are insufficient)"
     ]
   },
@@ -759,7 +691,7 @@
     "sourceHostname": "t.me",
     "publicationTier": "C",
     "autoPublishBlockedReasons": [
-      "validation-stale-60h"
+      "validation-stale-71h"
     ]
   },
   {
@@ -830,7 +762,7 @@
     "sourceHostname": "t.me",
     "publicationTier": "C",
     "autoPublishBlockedReasons": [
-      "validation-stale-60h"
+      "validation-stale-71h"
     ]
   },
   {
@@ -897,7 +829,7 @@
     "sourceHostname": "t.me",
     "publicationTier": "C",
     "autoPublishBlockedReasons": [
-      "validation-stale-60h",
+      "validation-stale-71h",
       "unconfirmed-country-evidence: No factual geographic evidence matching GLOBAL found in platform title, description, or verified source text. (Pronouns like \"us\", tags, or bare sourceUrls alone are insufficient)"
     ]
   },
@@ -965,7 +897,7 @@
     "sourceHostname": "t.me",
     "publicationTier": "C",
     "autoPublishBlockedReasons": [
-      "validation-stale-60h",
+      "validation-stale-71h",
       "unconfirmed-country-evidence: No factual geographic evidence matching GLOBAL found in platform title, description, or verified source text. (Pronouns like \"us\", tags, or bare sourceUrls alone are insufficient)"
     ]
   },
@@ -1037,7 +969,7 @@
     "sourceHostname": "t.me",
     "publicationTier": "C",
     "autoPublishBlockedReasons": [
-      "validation-stale-60h"
+      "validation-stale-71h"
     ]
   },
   {
@@ -1108,7 +1040,7 @@
     "sourceHostname": "t.me",
     "publicationTier": "C",
     "autoPublishBlockedReasons": [
-      "validation-stale-60h"
+      "validation-stale-71h"
     ]
   },
   {
@@ -1179,7 +1111,7 @@
     "sourceHostname": "t.me",
     "publicationTier": "C",
     "autoPublishBlockedReasons": [
-      "validation-stale-60h"
+      "validation-stale-71h"
     ]
   },
   {
@@ -1246,7 +1178,7 @@
     "sourceHostname": "t.me",
     "publicationTier": "C",
     "autoPublishBlockedReasons": [
-      "validation-stale-60h",
+      "validation-stale-71h",
       "unconfirmed-country-evidence: No factual geographic evidence matching GLOBAL found in platform title, description, or verified source text. (Pronouns like \"us\", tags, or bare sourceUrls alone are insufficient)"
     ]
   },
@@ -1318,7 +1250,7 @@
     "sourceHostname": "t.me",
     "publicationTier": "C",
     "autoPublishBlockedReasons": [
-      "validation-stale-60h"
+      "validation-stale-71h"
     ]
   },
   {
@@ -1385,7 +1317,7 @@
     "sourceHostname": "t.me",
     "publicationTier": "C",
     "autoPublishBlockedReasons": [
-      "validation-stale-60h",
+      "validation-stale-71h",
       "unconfirmed-country-evidence: No factual geographic evidence matching GLOBAL found in platform title, description, or verified source text. (Pronouns like \"us\", tags, or bare sourceUrls alone are insufficient)"
     ]
   },
@@ -1453,7 +1385,7 @@
     "sourceHostname": "t.me",
     "publicationTier": "C",
     "autoPublishBlockedReasons": [
-      "validation-stale-60h",
+      "validation-stale-71h",
       "unconfirmed-country-evidence: No factual geographic evidence matching CA found in platform title, description, or verified source text. (Pronouns like \"us\", tags, or bare sourceUrls alone are insufficient)"
     ]
   },
@@ -1525,7 +1457,7 @@
     "sourceHostname": "chat.whatsapp.com",
     "publicationTier": "C",
     "autoPublishBlockedReasons": [
-      "validation-stale-60h"
+      "validation-stale-71h"
     ]
   },
   {
@@ -1596,7 +1528,7 @@
     "sourceHostname": "chat.whatsapp.com",
     "publicationTier": "C",
     "autoPublishBlockedReasons": [
-      "validation-stale-60h"
+      "validation-stale-71h"
     ]
   },
   {
@@ -1663,7 +1595,7 @@
     "sourceHostname": "t.me",
     "publicationTier": "C",
     "autoPublishBlockedReasons": [
-      "validation-stale-36h",
+      "validation-stale-47h",
       "unconfirmed-country-evidence: No factual geographic evidence matching GLOBAL found in platform title, description, or verified source text. (Pronouns like \"us\", tags, or bare sourceUrls alone are insufficient)"
     ]
   },
@@ -1731,7 +1663,141 @@
     "sourceHostname": "t.me",
     "publicationTier": "C",
     "autoPublishBlockedReasons": [
-      "validation-stale-36h",
+      "validation-stale-47h",
+      "unconfirmed-country-evidence: No factual geographic evidence matching GLOBAL found in platform title, description, or verified source text. (Pronouns like \"us\", tags, or bare sourceUrls alone are insufficient)"
+    ]
+  },
+  {
+    "id": "job-for-ukrainians-telegram",
+    "slug": "job-for-ukrainians-telegram",
+    "title": "JOB for Ukrainians",
+    "platform": "telegram",
+    "vertical": "jobs",
+    "category": "sales-marketing-jobs",
+    "subcategory": "Remote Jobs",
+    "tags": [
+      "telegram",
+      "jobs",
+      "salesmarketingjobs"
+    ],
+    "inviteUrl": "https://t.me/jobforukrainians",
+    "description": "Платне розміщення вакансій @Jobs_KhrystynaБот для вiдправки вакансiй - @jobforukrainiansvacancy_botКанал з найбільшою кількість найкращих вакансій 🇺🇦і🌎Оновлення щодня 10:00IT, Med, Ed, Fin, Law and otherРекламний партнер https://teleads.com.ua",
+    "descriptionSource": "platform",
+    "language": null,
+    "country": "GLOBAL",
+    "countryCode": "GLOBAL",
+    "city": null,
+    "countryEvidence": null,
+    "jobTypes": [
+      "sales-marketing-jobs"
+    ],
+    "industries": [],
+    "workArrangement": "unknown",
+    "experienceLevels": [],
+    "visaSponsorship": "unknown",
+    "accessType": "unknown",
+    "communityType": "unknown",
+    "memberCount": 44655,
+    "memberCountSource": "https://t.me/jobforukrainians",
+    "memberCountCheckedAt": "2026-11-29T14:44:15.668Z",
+    "verificationStatus": "unverified",
+    "linkStatus": "active",
+    "lastKnownLinkStatus": "active",
+    "lastSuccessfulValidationAt": "2026-11-29T14:44:15.668Z",
+    "sourceUrls": [
+      "https://t.me/jobforukrainians"
+    ],
+    "sourceCheckedAt": null,
+    "sourceVerification": null,
+    "discoveryMethod": "gemini-search",
+    "discoveredAt": "2026-11-29T14:44:15.668Z",
+    "lastCheckedAt": "2026-11-29T14:44:15.668Z",
+    "updatedAt": "2026-11-29T14:44:15.668Z",
+    "safetyFlags": [],
+    "guildId": null,
+    "published": false,
+    "featured": false,
+    "firstSeenAt": "2026-11-29T14:44:15.668Z",
+    "lastSeenAt": "2026-11-29T14:44:15.668Z",
+    "timesSeen": 1,
+    "providerIds": [
+      "gemini-search"
+    ],
+    "observedRunIds": [
+      "run_1795963455668_dnld8",
+      "run_1795963456717_vmmqz"
+    ],
+    "querySource": "site:t.me Remote tech jobs OR Remote job alerts",
+    "sourceHostname": "t.me",
+    "publicationTier": "C",
+    "autoPublishBlockedReasons": [
+      "unconfirmed-country-evidence: No factual geographic evidence matching GLOBAL found in platform title, description, or verified source text. (Pronouns like \"us\", tags, or bare sourceUrls alone are insufficient)"
+    ]
+  },
+  {
+    "id": "no-fluff-jobs-it-telegram",
+    "slug": "no-fluff-jobs-it-telegram",
+    "title": "No Fluff Jobs | Вакансії в IT і не тільки",
+    "platform": "telegram",
+    "vertical": "jobs",
+    "category": "sales-marketing-jobs",
+    "subcategory": "Remote Jobs",
+    "tags": [
+      "telegram",
+      "jobs",
+      "salesmarketingjobs"
+    ],
+    "inviteUrl": "https://t.me/nofluffjobsukraine",
+    "description": "No Fluff Jobs — публікуємо вакансії, які відповідають вашим вимогам. Пропозиції для програмістів та нетeхнічних спеціалістів в Україні, Польщі та інших країнах ЄС. https://nofluffjobs.com/ua",
+    "descriptionSource": "platform",
+    "language": null,
+    "country": "GLOBAL",
+    "countryCode": "GLOBAL",
+    "city": null,
+    "countryEvidence": null,
+    "jobTypes": [
+      "sales-marketing-jobs"
+    ],
+    "industries": [],
+    "workArrangement": "unknown",
+    "experienceLevels": [],
+    "visaSponsorship": "unknown",
+    "accessType": "unknown",
+    "communityType": "unknown",
+    "memberCount": 4603,
+    "memberCountSource": "https://t.me/nofluffjobsukraine",
+    "memberCountCheckedAt": "2026-11-29T14:44:15.668Z",
+    "verificationStatus": "unverified",
+    "linkStatus": "active",
+    "lastKnownLinkStatus": "active",
+    "lastSuccessfulValidationAt": "2026-11-29T14:44:15.668Z",
+    "sourceUrls": [
+      "https://t.me/nofluffjobsukraine"
+    ],
+    "sourceCheckedAt": null,
+    "sourceVerification": null,
+    "discoveryMethod": "gemini-search",
+    "discoveredAt": "2026-11-29T14:44:15.668Z",
+    "lastCheckedAt": "2026-11-29T14:44:15.668Z",
+    "updatedAt": "2026-11-29T14:44:15.668Z",
+    "safetyFlags": [],
+    "guildId": null,
+    "published": false,
+    "featured": false,
+    "firstSeenAt": "2026-11-29T14:44:15.668Z",
+    "lastSeenAt": "2026-11-29T14:44:15.668Z",
+    "timesSeen": 1,
+    "providerIds": [
+      "gemini-search"
+    ],
+    "observedRunIds": [
+      "run_1795963455668_dnld8",
+      "run_1795963457128_ebfhe"
+    ],
+    "querySource": "site:t.me Remote tech jobs OR Remote job alerts",
+    "sourceHostname": "t.me",
+    "publicationTier": "C",
+    "autoPublishBlockedReasons": [
       "unconfirmed-country-evidence: No factual geographic evidence matching GLOBAL found in platform title, description, or verified source text. (Pronouns like \"us\", tags, or bare sourceUrls alone are insufficient)"
     ]
   }
