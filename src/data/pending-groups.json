@@ -1,73 +1,5 @@
 [
   {
-    "id": "medical-representative-job-telegram",
-    "slug": "medical-representative-job-telegram",
-    "title": "Medical representative job",
-    "platform": "telegram",
-    "vertical": "jobs",
-    "category": "healthcare-jobs",
-    "subcategory": "Bangalore Jobs",
-    "tags": [
-      "telegram",
-      "jobs",
-      "healthcarejobs"
-    ],
-    "inviteUrl": "https://t.me/mrjobsindia",
-    "description": "This group is Created for MR job postingGroup is for information purpose. Act on your risk. Read policy and terms of data use",
-    "descriptionSource": "platform",
-    "language": null,
-    "country": "IN",
-    "countryCode": "IN",
-    "city": null,
-    "countryEvidence": null,
-    "jobTypes": [
-      "healthcare-jobs"
-    ],
-    "industries": [],
-    "workArrangement": "unknown",
-    "experienceLevels": [],
-    "visaSponsorship": "unknown",
-    "accessType": "unknown",
-    "communityType": "unknown",
-    "memberCount": 14724,
-    "memberCountSource": "https://t.me/mrjobsindia",
-    "memberCountCheckedAt": "2026-11-23T16:42:10.499Z",
-    "verificationStatus": "unverified",
-    "linkStatus": "active",
-    "lastKnownLinkStatus": "active",
-    "lastSuccessfulValidationAt": "2026-11-23T16:42:10.499Z",
-    "sourceUrls": [
-      "https://t.me/mrjobsindia"
-    ],
-    "sourceCheckedAt": null,
-    "sourceVerification": null,
-    "discoveryMethod": "gemini-search",
-    "discoveredAt": "2026-11-23T16:42:10.499Z",
-    "lastCheckedAt": "2026-11-23T16:42:10.499Z",
-    "updatedAt": "2026-11-23T16:42:10.499Z",
-    "safetyFlags": [],
-    "guildId": null,
-    "published": false,
-    "featured": false,
-    "firstSeenAt": "2026-11-23T16:42:10.499Z",
-    "lastSeenAt": "2026-11-23T16:42:10.499Z",
-    "timesSeen": 1,
-    "providerIds": [
-      "gemini-search"
-    ],
-    "observedRunIds": [
-      "run_1795452130499_qw23b",
-      "run_1795452130874_agomk"
-    ],
-    "querySource": "site:t.me Bangalore tech jobs OR Bangalore job alerts",
-    "sourceHostname": "t.me",
-    "publicationTier": "C",
-    "autoPublishBlockedReasons": [
-      "validation-stale-142h",
-      "unconfirmed-country-evidence: No factual geographic evidence matching IN found in platform title, description, or verified source text. (Pronouns like \"us\", tags, or bare sourceUrls alone are insufficient)"
-    ]
-  },
-  {
     "id": "somalijobs-inc-telegram",
     "slug": "somalijobs-inc-telegram",
     "title": "Somalijobs Inc",
@@ -131,7 +63,7 @@
     "sourceHostname": "t.me",
     "publicationTier": "C",
     "autoPublishBlockedReasons": [
-      "validation-stale-118h",
+      "validation-stale-145h",
       "unconfirmed-country-evidence: No factual geographic evidence matching GLOBAL found in platform title, description, or verified source text. (Pronouns like \"us\", tags, or bare sourceUrls alone are insufficient)"
     ]
   },
@@ -199,7 +131,7 @@
     "sourceHostname": "t.me",
     "publicationTier": "C",
     "autoPublishBlockedReasons": [
-      "validation-stale-94h",
+      "validation-stale-121h",
       "unconfirmed-country-evidence: No factual geographic evidence matching GLOBAL found in platform title, description, or verified source text. (Pronouns like \"us\", tags, or bare sourceUrls alone are insufficient)"
     ]
   },
@@ -276,7 +208,7 @@
     "sourceHostname": "t.me",
     "publicationTier": "C",
     "autoPublishBlockedReasons": [
-      "validation-stale-94h",
+      "validation-stale-121h",
       "duplicate-published: Matching community title on telegram: \"Remote Jobs👨‍💻\" vs \"Remote Jobs\""
     ]
   },
@@ -344,7 +276,7 @@
     "sourceHostname": "t.me",
     "publicationTier": "C",
     "autoPublishBlockedReasons": [
-      "validation-stale-94h",
+      "validation-stale-121h",
       "unconfirmed-country-evidence: No factual geographic evidence matching GLOBAL found in platform title, description, or verified source text. (Pronouns like \"us\", tags, or bare sourceUrls alone are insufficient)"
     ]
   },
@@ -412,7 +344,7 @@
     "sourceHostname": "t.me",
     "publicationTier": "C",
     "autoPublishBlockedReasons": [
-      "validation-stale-94h",
+      "validation-stale-121h",
       "unconfirmed-country-evidence: No factual geographic evidence matching GLOBAL found in platform title, description, or verified source text. (Pronouns like \"us\", tags, or bare sourceUrls alone are insufficient)"
     ]
   },
@@ -480,7 +412,7 @@
     "sourceHostname": "discord.gg",
     "publicationTier": "C",
     "autoPublishBlockedReasons": [
-      "validation-stale-94h",
+      "validation-stale-121h",
       "unconfirmed-country-evidence: No factual geographic evidence matching GLOBAL found in platform title, description, or verified source text. (Pronouns like \"us\", tags, or bare sourceUrls alone are insufficient)"
     ]
   },
@@ -552,7 +484,7 @@
     "sourceHostname": "t.me",
     "publicationTier": "C",
     "autoPublishBlockedReasons": [
-      "validation-stale-71h"
+      "validation-stale-98h"
     ]
   },
   {
@@ -619,7 +551,7 @@
     "sourceHostname": "t.me",
     "publicationTier": "C",
     "autoPublishBlockedReasons": [
-      "validation-stale-71h",
+      "validation-stale-98h",
       "unconfirmed-country-evidence: No factual geographic evidence matching GLOBAL found in platform title, description, or verified source text. (Pronouns like \"us\", tags, or bare sourceUrls alone are insufficient)"
     ]
   },
@@ -691,7 +623,7 @@
     "sourceHostname": "t.me",
     "publicationTier": "C",
     "autoPublishBlockedReasons": [
-      "validation-stale-71h"
+      "validation-stale-98h"
     ]
   },
   {
@@ -762,7 +694,7 @@
     "sourceHostname": "t.me",
     "publicationTier": "C",
     "autoPublishBlockedReasons": [
-      "validation-stale-71h"
+      "validation-stale-98h"
     ]
   },
   {
@@ -829,7 +761,7 @@
     "sourceHostname": "t.me",
     "publicationTier": "C",
     "autoPublishBlockedReasons": [
-      "validation-stale-71h",
+      "validation-stale-98h",
       "unconfirmed-country-evidence: No factual geographic evidence matching GLOBAL found in platform title, description, or verified source text. (Pronouns like \"us\", tags, or bare sourceUrls alone are insufficient)"
     ]
   },
@@ -897,7 +829,7 @@
     "sourceHostname": "t.me",
     "publicationTier": "C",
     "autoPublishBlockedReasons": [
-      "validation-stale-71h",
+      "validation-stale-98h",
       "unconfirmed-country-evidence: No factual geographic evidence matching GLOBAL found in platform title, description, or verified source text. (Pronouns like \"us\", tags, or bare sourceUrls alone are insufficient)"
     ]
   },
@@ -969,7 +901,7 @@
     "sourceHostname": "t.me",
     "publicationTier": "C",
     "autoPublishBlockedReasons": [
-      "validation-stale-71h"
+      "validation-stale-98h"
     ]
   },
   {
@@ -1040,7 +972,7 @@
     "sourceHostname": "t.me",
     "publicationTier": "C",
     "autoPublishBlockedReasons": [
-      "validation-stale-71h"
+      "validation-stale-98h"
     ]
   },
   {
@@ -1111,7 +1043,7 @@
     "sourceHostname": "t.me",
     "publicationTier": "C",
     "autoPublishBlockedReasons": [
-      "validation-stale-71h"
+      "validation-stale-98h"
     ]
   },
   {
@@ -1178,7 +1110,7 @@
     "sourceHostname": "t.me",
     "publicationTier": "C",
     "autoPublishBlockedReasons": [
-      "validation-stale-71h",
+      "validation-stale-98h",
       "unconfirmed-country-evidence: No factual geographic evidence matching GLOBAL found in platform title, description, or verified source text. (Pronouns like \"us\", tags, or bare sourceUrls alone are insufficient)"
     ]
   },
@@ -1250,7 +1182,7 @@
     "sourceHostname": "t.me",
     "publicationTier": "C",
     "autoPublishBlockedReasons": [
-      "validation-stale-71h"
+      "validation-stale-98h"
     ]
   },
   {
@@ -1317,7 +1249,7 @@
     "sourceHostname": "t.me",
     "publicationTier": "C",
     "autoPublishBlockedReasons": [
-      "validation-stale-71h",
+      "validation-stale-98h",
       "unconfirmed-country-evidence: No factual geographic evidence matching GLOBAL found in platform title, description, or verified source text. (Pronouns like \"us\", tags, or bare sourceUrls alone are insufficient)"
     ]
   },
@@ -1385,7 +1317,7 @@
     "sourceHostname": "t.me",
     "publicationTier": "C",
     "autoPublishBlockedReasons": [
-      "validation-stale-71h",
+      "validation-stale-98h",
       "unconfirmed-country-evidence: No factual geographic evidence matching CA found in platform title, description, or verified source text. (Pronouns like \"us\", tags, or bare sourceUrls alone are insufficient)"
     ]
   },
@@ -1457,7 +1389,7 @@
     "sourceHostname": "chat.whatsapp.com",
     "publicationTier": "C",
     "autoPublishBlockedReasons": [
-      "validation-stale-71h"
+      "validation-stale-98h"
     ]
   },
   {
@@ -1528,7 +1460,7 @@
     "sourceHostname": "chat.whatsapp.com",
     "publicationTier": "C",
     "autoPublishBlockedReasons": [
-      "validation-stale-71h"
+      "validation-stale-98h"
     ]
   },
   {
@@ -1595,7 +1527,7 @@
     "sourceHostname": "t.me",
     "publicationTier": "C",
     "autoPublishBlockedReasons": [
-      "validation-stale-47h",
+      "validation-stale-74h",
       "unconfirmed-country-evidence: No factual geographic evidence matching GLOBAL found in platform title, description, or verified source text. (Pronouns like \"us\", tags, or bare sourceUrls alone are insufficient)"
     ]
   },
@@ -1663,7 +1595,7 @@
     "sourceHostname": "t.me",
     "publicationTier": "C",
     "autoPublishBlockedReasons": [
-      "validation-stale-47h",
+      "validation-stale-74h",
       "unconfirmed-country-evidence: No factual geographic evidence matching GLOBAL found in platform title, description, or verified source text. (Pronouns like \"us\", tags, or bare sourceUrls alone are insufficient)"
     ]
   },
@@ -1731,6 +1663,7 @@
     "sourceHostname": "t.me",
     "publicationTier": "C",
     "autoPublishBlockedReasons": [
+      "validation-stale-27h",
       "unconfirmed-country-evidence: No factual geographic evidence matching GLOBAL found in platform title, description, or verified source text. (Pronouns like \"us\", tags, or bare sourceUrls alone are insufficient)"
     ]
   },
@@ -1795,6 +1728,74 @@
       "run_1795963457128_ebfhe"
     ],
     "querySource": "site:t.me Remote tech jobs OR Remote job alerts",
+    "sourceHostname": "t.me",
+    "publicationTier": "C",
+    "autoPublishBlockedReasons": [
+      "validation-stale-27h",
+      "unconfirmed-country-evidence: No factual geographic evidence matching GLOBAL found in platform title, description, or verified source text. (Pronouns like \"us\", tags, or bare sourceUrls alone are insufficient)"
+    ]
+  },
+  {
+    "id": "government-jobs-alert-sarkari-naukri-telegram",
+    "slug": "government-jobs-alert-sarkari-naukri-telegram",
+    "title": "Government Jobs Alert Sarkari Naukri",
+    "platform": "telegram",
+    "vertical": "jobs",
+    "category": "government-jobs",
+    "subcategory": "Public Sector",
+    "tags": [
+      "telegram",
+      "jobs",
+      "governmentjobs"
+    ],
+    "inviteUrl": "https://t.me/Government_Jobs_Sarkari_Naukri",
+    "description": "Government Jobs Alert Sarkari Naukri",
+    "descriptionSource": "platform",
+    "language": null,
+    "country": "GLOBAL",
+    "countryCode": "GLOBAL",
+    "city": null,
+    "countryEvidence": null,
+    "jobTypes": [
+      "government-jobs"
+    ],
+    "industries": [],
+    "workArrangement": "unknown",
+    "experienceLevels": [],
+    "visaSponsorship": "unknown",
+    "accessType": "unknown",
+    "communityType": "unknown",
+    "memberCount": 204717,
+    "memberCountSource": "https://t.me/Government_Jobs_Sarkari_Naukri",
+    "memberCountCheckedAt": "2026-11-30T17:34:50.151Z",
+    "verificationStatus": "unverified",
+    "linkStatus": "active",
+    "lastKnownLinkStatus": "active",
+    "lastSuccessfulValidationAt": "2026-11-30T17:34:50.151Z",
+    "sourceUrls": [
+      "https://t.me/Government_Jobs_Sarkari_Naukri"
+    ],
+    "sourceCheckedAt": null,
+    "sourceVerification": null,
+    "discoveryMethod": "gemini-search",
+    "discoveredAt": "2026-11-30T17:34:50.151Z",
+    "lastCheckedAt": "2026-11-30T17:34:50.151Z",
+    "updatedAt": "2026-11-30T17:34:50.151Z",
+    "safetyFlags": [],
+    "guildId": null,
+    "published": false,
+    "featured": false,
+    "firstSeenAt": "2026-11-30T17:34:50.151Z",
+    "lastSeenAt": "2026-11-30T17:34:50.151Z",
+    "timesSeen": 1,
+    "providerIds": [
+      "gemini-search"
+    ],
+    "observedRunIds": [
+      "run_1796060090151_zd0lx",
+      "run_1796060091000_7h9me"
+    ],
+    "querySource": "site:t.me government job alerts Global Telegram",
     "sourceHostname": "t.me",
     "publicationTier": "C",
     "autoPublishBlockedReasons": [
