@@ -16582,5 +16582,14 @@
     "lastSeenAt": "2026-12-01T08:01:09.025Z",
     "timesSeen": 1,
     "title": "2mrOAcdJTaKDFcPy5lYwdj"
+  },
+  {
+    "url": "https://t.me/somalijobsinc",
+    "platform": "telegram",
+    "title": "Somalijobs Inc",
+    "reason": "insufficient-publication-confidence",
+    "date": "2026-12-02T09:35:06.565Z",
+    "lastSeenAt": "2026-12-02T09:35:06.565Z",
+    "timesSeen": 1
   }
 ]
