@@ -16771,5 +16771,23 @@
     "date": "2026-12-04T09:21:48.476Z",
     "lastSeenAt": "2026-12-04T09:21:48.476Z",
     "timesSeen": 1
+  },
+  {
+    "url": "https://t.me/devops_jobs",
+    "platform": "telegram",
+    "title": "DevOps Jobs - работа и аналитика",
+    "reason": "insufficient-publication-confidence",
+    "date": "2026-12-04T19:58:53.118Z",
+    "lastSeenAt": "2026-12-04T19:58:53.118Z",
+    "timesSeen": 1
+  },
+  {
+    "url": "https://t.me/TechJobsHub",
+    "platform": "telegram",
+    "title": "Tech Jobs Hub",
+    "reason": "insufficient-publication-confidence",
+    "date": "2026-12-04T19:58:53.118Z",
+    "lastSeenAt": "2026-12-04T19:58:53.118Z",
+    "timesSeen": 1
   }
 ]

@@ -1,141 +1,5 @@
 [
   {
-    "id": "devops-jobs-telegram",
-    "slug": "devops-jobs-telegram",
-    "title": "DevOps Jobs - работа и аналитика",
-    "platform": "telegram",
-    "vertical": "jobs",
-    "category": "engineering-jobs",
-    "subcategory": "Remote Jobs",
-    "tags": [
-      "telegram",
-      "jobs",
-      "engineeringjobs"
-    ],
-    "inviteUrl": "https://t.me/devops_jobs",
-    "description": "Публикуем вакансии и запросы на поиск работы по направлению DevOps & SRE.Обмен инсайдами и аналитикой на рынке труда DevOps & SRE.Вакансии в @devops_jobs_feedFAQ и правила: https://git.io/JtnWbСтарт бота \"/man\"См.также: @devops_ru, @kubernetes_ru",
-    "descriptionSource": "platform",
-    "language": null,
-    "country": "GLOBAL",
-    "countryCode": "GLOBAL",
-    "city": null,
-    "countryEvidence": null,
-    "jobTypes": [
-      "engineering-jobs"
-    ],
-    "industries": [],
-    "workArrangement": "unknown",
-    "experienceLevels": [],
-    "visaSponsorship": "unknown",
-    "accessType": "unknown",
-    "communityType": "unknown",
-    "memberCount": 23039,
-    "memberCountSource": "https://t.me/devops_jobs",
-    "memberCountCheckedAt": "2026-11-27T15:48:53.511Z",
-    "verificationStatus": "unverified",
-    "linkStatus": "active",
-    "lastKnownLinkStatus": "active",
-    "lastSuccessfulValidationAt": "2026-11-27T15:48:53.511Z",
-    "sourceUrls": [
-      "https://t.me/devops_jobs"
-    ],
-    "sourceCheckedAt": null,
-    "sourceVerification": null,
-    "discoveryMethod": "gemini-search",
-    "discoveredAt": "2026-11-27T15:48:53.511Z",
-    "lastCheckedAt": "2026-11-27T15:48:53.511Z",
-    "updatedAt": "2026-11-27T15:48:53.511Z",
-    "safetyFlags": [],
-    "guildId": null,
-    "published": false,
-    "featured": false,
-    "firstSeenAt": "2026-11-27T15:48:53.511Z",
-    "lastSeenAt": "2026-11-27T15:48:53.511Z",
-    "timesSeen": 1,
-    "providerIds": [
-      "gemini-search"
-    ],
-    "observedRunIds": [
-      "run_1795794533511_0xota",
-      "run_1795794535042_qeeqe"
-    ],
-    "querySource": "site:t.me Remote tech jobs OR Remote job alerts",
-    "sourceHostname": "t.me",
-    "publicationTier": "C",
-    "autoPublishBlockedReasons": [
-      "validation-stale-162h",
-      "unconfirmed-country-evidence: No factual geographic evidence matching GLOBAL found in platform title, description, or verified source text. (Pronouns like \"us\", tags, or bare sourceUrls alone are insufficient)"
-    ]
-  },
-  {
-    "id": "tech-jobs-hub-telegram",
-    "slug": "tech-jobs-hub-telegram",
-    "title": "Tech Jobs Hub",
-    "platform": "telegram",
-    "vertical": "jobs",
-    "category": "engineering-jobs",
-    "subcategory": "Remote Jobs",
-    "tags": [
-      "telegram",
-      "jobs",
-      "engineeringjobs"
-    ],
-    "inviteUrl": "https://t.me/TechJobsHub",
-    "description": "All Tech Jobs Information provided in this Channel",
-    "descriptionSource": "platform",
-    "language": null,
-    "country": "GLOBAL",
-    "countryCode": "GLOBAL",
-    "city": null,
-    "countryEvidence": null,
-    "jobTypes": [
-      "engineering-jobs"
-    ],
-    "industries": [],
-    "workArrangement": "unknown",
-    "experienceLevels": [],
-    "visaSponsorship": "unknown",
-    "accessType": "unknown",
-    "communityType": "unknown",
-    "memberCount": 3,
-    "memberCountSource": "https://t.me/TechJobsHub",
-    "memberCountCheckedAt": "2026-11-27T15:48:53.511Z",
-    "verificationStatus": "unverified",
-    "linkStatus": "active",
-    "lastKnownLinkStatus": "active",
-    "lastSuccessfulValidationAt": "2026-11-27T15:48:53.511Z",
-    "sourceUrls": [
-      "https://t.me/TechJobsHub"
-    ],
-    "sourceCheckedAt": null,
-    "sourceVerification": null,
-    "discoveryMethod": "gemini-search",
-    "discoveredAt": "2026-11-27T15:48:53.511Z",
-    "lastCheckedAt": "2026-11-27T15:48:53.511Z",
-    "updatedAt": "2026-11-27T15:48:53.511Z",
-    "safetyFlags": [],
-    "guildId": null,
-    "published": false,
-    "featured": false,
-    "firstSeenAt": "2026-11-27T15:48:53.511Z",
-    "lastSeenAt": "2026-11-27T15:48:53.511Z",
-    "timesSeen": 1,
-    "providerIds": [
-      "gemini-search"
-    ],
-    "observedRunIds": [
-      "run_1795794533511_0xota",
-      "run_1795794535489_npkux"
-    ],
-    "querySource": "site:t.me Remote tech jobs OR Remote job alerts",
-    "sourceHostname": "t.me",
-    "publicationTier": "C",
-    "autoPublishBlockedReasons": [
-      "validation-stale-162h",
-      "unconfirmed-country-evidence: No factual geographic evidence matching GLOBAL found in platform title, description, or verified source text. (Pronouns like \"us\", tags, or bare sourceUrls alone are insufficient)"
-    ]
-  },
-  {
     "id": "job-for-ukrainians-telegram",
     "slug": "job-for-ukrainians-telegram",
     "title": "JOB for Ukrainians",
@@ -199,7 +63,7 @@
     "sourceHostname": "t.me",
     "publicationTier": "C",
     "autoPublishBlockedReasons": [
-      "validation-stale-115h",
+      "validation-stale-125h",
       "unconfirmed-country-evidence: No factual geographic evidence matching GLOBAL found in platform title, description, or verified source text. (Pronouns like \"us\", tags, or bare sourceUrls alone are insufficient)"
     ]
   },
@@ -267,7 +131,7 @@
     "sourceHostname": "t.me",
     "publicationTier": "C",
     "autoPublishBlockedReasons": [
-      "validation-stale-115h",
+      "validation-stale-125h",
       "unconfirmed-country-evidence: No factual geographic evidence matching GLOBAL found in platform title, description, or verified source text. (Pronouns like \"us\", tags, or bare sourceUrls alone are insufficient)"
     ]
   },
@@ -335,7 +199,7 @@
     "sourceHostname": "t.me",
     "publicationTier": "C",
     "autoPublishBlockedReasons": [
-      "validation-stale-88h",
+      "validation-stale-98h",
       "unconfirmed-country-evidence: No factual geographic evidence matching GLOBAL found in platform title, description, or verified source text. (Pronouns like \"us\", tags, or bare sourceUrls alone are insufficient)"
     ]
   }
