@@ -16789,5 +16789,23 @@
     "date": "2026-12-04T19:58:53.118Z",
     "lastSeenAt": "2026-12-04T19:58:53.118Z",
     "timesSeen": 1
+  },
+  {
+    "url": "https://t.me/jobforukrainians",
+    "platform": "telegram",
+    "title": "JOB for Ukrainians",
+    "reason": "insufficient-publication-confidence",
+    "date": "2026-12-06T14:46:59.711Z",
+    "lastSeenAt": "2026-12-06T14:46:59.711Z",
+    "timesSeen": 1
+  },
+  {
+    "url": "https://t.me/nofluffjobsukraine",
+    "platform": "telegram",
+    "title": "No Fluff Jobs | Вакансії в IT і не тільки",
+    "reason": "insufficient-publication-confidence",
+    "date": "2026-12-06T14:46:59.711Z",
+    "lastSeenAt": "2026-12-06T14:46:59.711Z",
+    "timesSeen": 1
   }
 ]
