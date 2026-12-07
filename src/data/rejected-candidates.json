@@ -16807,5 +16807,14 @@
     "date": "2026-12-06T14:46:59.711Z",
     "lastSeenAt": "2026-12-06T14:46:59.711Z",
     "timesSeen": 1
+  },
+  {
+    "url": "https://t.me/Government_Jobs_Sarkari_Naukri",
+    "platform": "telegram",
+    "title": "Government Jobs Alert Sarkari Naukri",
+    "reason": "insufficient-publication-confidence",
+    "date": "2026-12-07T17:40:46.154Z",
+    "lastSeenAt": "2026-12-07T17:40:46.154Z",
+    "timesSeen": 1
   }
 ]
