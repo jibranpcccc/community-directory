@@ -56,5 +56,27 @@
     "guildId": "1045555763264880640",
     "countryCode": "CA",
     "category": "tech-jobs"
+  },
+  {
+    "id": "remote-jobs-daily-telegram",
+    "slug": "remote-jobs-daily-telegram",
+    "title": "Remote jobs daily",
+    "platform": "telegram",
+    "inviteUrl": "https://t.me/remote_jobs_daily",
+    "publishedAt": "2026-08-27T16:58:43.400Z",
+    "unpublishedAt": "2026-12-14T23:38:43.041Z",
+    "unpublishReason": "dead-link: Rejected: Personal contact page, not a public group or channel",
+    "lastKnownStatus": "dead",
+    "guildId": null,
+    "countryCode": "GLOBAL",
+    "category": "government-jobs",
+    "countryEvidence": {
+      "sourceType": "platform-title",
+      "text": "Remote jobs daily",
+      "checkedAt": "2026-08-27T16:58:52.023Z"
+    },
+    "sourceUrls": [
+      "https://t.me/remote_jobs_daily"
+    ]
   }
 ]
